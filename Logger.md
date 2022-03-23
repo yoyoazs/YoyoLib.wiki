@@ -1,5 +1,3 @@
-# Logger
-
 ## Simple use
 
 ```js
