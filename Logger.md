@@ -31,6 +31,13 @@ Allows to log in the console in red<br>
 
 You can change the color of the font or the background with the letter F for the font and B for the background then add behind the letter of the color (B, R, G, Y, M, C, W ) and use UR to reset (don't forget the % in front)
 
+```js
+logger.log({content: "test log", name: "TEST"});
+/*out
+[19:08:20] [TEST/LOG] test log
+*/
+```
+
 ## Other use
 
 ### print a table
