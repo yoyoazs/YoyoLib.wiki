@@ -1,13 +1,19 @@
-# Wiki of the lib yoyolib
+# Home
 
-This lib is made to simplify your life with several easy to use systems, like a logger or a multilang system, other systems will arrive in the future that's why I invite you to join my discord server which will be created soon, the link will be put on the wiki once created.
+Welcome to the documentation for YoyoLib, a lightweight library designed for logging and multilingual support in your Node.js applications.
 
-I aim to create several libs including one for discord.js allowing you to create bots more easily while using discord.js
+## Installation
 
-## Dependencies
+To start using YoyoLib in your project, follow these installation steps:
 
-yoyolib depends on path and fs to work 
+```bash
+npm install yoyolib
+```
 
-fs: I use the [latest](https://www.npmjs.com/package/fs) version<br>
-path : I use the [latest](https://www.npmjs.com/package/path) version
+## Key Features
+YoyoLib offers several useful features to simplify the development of your application:
+
+-*Logging*: Manage your application logs with the Logger. Customize the log format and save them to files if needed.
+
+Multi-language Support: Use the LangManager to support multiple languages in your application. Easily manage language files and access messages in the active language.
 
