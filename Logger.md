@@ -32,8 +32,9 @@ logger.log({ content: "Message with options", name: "TEST", console: false, log:
 ```JS
 const { createLogger } = require('yoyolib');
 const logger = createLogger();
-logger.log("{%FBold}Bold{%FRS}Normal{%FB}Blue{%BR}Test blue and background red");
+logger.log("{%FBold}Bold{%FRS}Normal{%FB}Blue{%BR}Text blue and background red");
 ```
+If you're eager to explore the available text and font colors, along with various styles that you can use in your log messages, head over to our [Text and Font Colors Reference](Logger Style) guide. It provides a comprehensive list and examples of the colors and styles you can leverage to enhance the appearance of your log output
 
 ## Customizing Log Formatting
 
