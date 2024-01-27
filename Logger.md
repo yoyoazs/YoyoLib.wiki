@@ -27,6 +27,14 @@ const logger = createLogger();
 logger.log({ content: "Message with options", name: "TEST", console: false, log: false});
 ```
 
+### 3. Using Styles in Messages:
+
+```JS
+const { createLogger } = require('yoyolib');
+const logger = createLogger();
+logger.log("{%FBold}Bold{%FRS}Normal{%FB}Blue{%BR}Test blue and background red");
+```
+
 ## Customizing Log Formatting
 
 The Logger allows you to customize the formatting of log messages by configuring the colors for different parts. For example:
