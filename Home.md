@@ -97,3 +97,12 @@ console.log(message); // Output: Ceci est un test.
 message = langManager.use('message.testVariables', { user: "yoyoazs" });
 console.log(message); // Output: Bonjour yoyoazs !
 ```
+
+## API
+
+- [Logger API](Logger)
+- [LangManager API](LangManager)
+
+## License
+
+This project is licensed under the [YoyoLib Custom License](LICENSE) - see the LICENSE file for details.
