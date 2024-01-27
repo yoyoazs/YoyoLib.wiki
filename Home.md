@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the documentation for YoyoLib, a lightweight library designed for logging and multilingual support in your Node.js applications.
 
 ## Installation
