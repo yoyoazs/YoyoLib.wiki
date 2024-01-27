@@ -47,7 +47,7 @@ logger.log({ content: "test log", console: false, log: false });
 ```
 ### Multi-language Support
 JSON Files
-Create language files (e.g., en_EN.json and fr_FR.json) with content like:
+Create language files (e.g., `en_EN.json` and `fr_FR.json`) with content like:
 
 ```JSON
 // "en_EN.json"
@@ -66,7 +66,7 @@ Create language files (e.g., en_EN.json and fr_FR.json) with content like:
     }
 }
 ```
-Place these files in a folder named lang.
+Place these files in a folder named `lang`.
 ```JS
 // Import YoyoLib
 const { createLangManager } = require('yoyolib');
