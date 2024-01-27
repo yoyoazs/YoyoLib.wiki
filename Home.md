@@ -44,7 +44,7 @@ logger.log({ content: "test log", name: "TEST" });
 
 // Print a log with options to control console and log writing
 logger.log({ content: "test log", console: false, log: false });
-
+```
 ### Multi-language Support
 JSON Files
 Create language files (e.g., en_EN.json and fr_FR.json) with content like:
